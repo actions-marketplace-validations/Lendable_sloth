@@ -1,7 +1,7 @@
 import * as github from "@actions/github";
 import { inputs } from "./inputs";
 import { RelevantCheckRuns } from "./relevant-check-runs";
-import type { PaginatingEndpoints } from "@octokit/plugin-paginate-rest/dist-types/types";
+import type { PaginatingEndpoints } from "@octokit/plugin-paginate-rest";
 
 export type CheckRun =
   PaginatingEndpoints["GET /repos/{owner}/{repo}/commits/{ref}/check-runs"]["response"]["data"][number];
@@ -22,7 +22,11 @@ export const fetchCheckRuns = async (): Promise<RelevantCheckRuns> => {
 
   for await (const { data } of iterator) {
     for (const run of data) {
-      if (run.name === inputs.name || inputs.ignored.has(run.name)) {
+      const selfMatch = inputs.caseSensitive
+        ? run.name === inputs.name
+        : run.name.toLowerCase() === inputs.name.toLowerCase();
+
+      if (selfMatch || inputs.ignored.matches(run.name)) {
         continue;
       }
 

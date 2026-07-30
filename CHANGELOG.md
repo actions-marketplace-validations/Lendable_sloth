@@ -1,5 +1,37 @@
 # Changelog
 
+## [1.2.1](https://github.com/Lendable/sloth/compare/1.2.0...1.2.1) (2026-07-30)
+
+
+### Bug Fixes
+
+* **deps:** Update @actions/core, @actions/github and undici to patch advisories ([#148](https://github.com/Lendable/sloth/issues/148)) ([4f4f118](https://github.com/Lendable/sloth/commit/4f4f118709af7f483725a9cdea9dcfb329bbd4b7))
+
+## [1.2.0](https://github.com/Lendable/sloth/compare/1.1.0...1.2.0) (2026-05-15)
+
+
+### Features
+
+* Add case-sensitive input to control name matching behaviour ([#139](https://github.com/Lendable/sloth/issues/139)) ([78a8f18](https://github.com/Lendable/sloth/commit/78a8f185e03b0ff0ac0f6defab9c56f90f9f2c90))
+
+## [1.1.0](https://github.com/Lendable/sloth/compare/1.0.0...1.1.0) (2026-04-07)
+
+
+### Features
+
+* Add allow-empty option for path-filtered workflow support ([#131](https://github.com/Lendable/sloth/issues/131)) ([caf95c6](https://github.com/Lendable/sloth/commit/caf95c69c1f2288f768180938b4c9d6659176d76))
+
+## [1.0.0](https://github.com/Lendable/sloth/compare/0.2.2...1.0.0) (2026-03-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* default node version bumped to v24
+
+### Features
+
+* Enhance ignored checks to support wildcard patterns ([#128](https://github.com/Lendable/sloth/issues/128)) ([7428b53](https://github.com/Lendable/sloth/commit/7428b53ec0e9f9b44883a530775fe67c62ed3e81))
+
 ## [0.2.2](https://github.com/Lendable/sloth/compare/0.2.1...0.2.2) (2025-10-15)
 
 
